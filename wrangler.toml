@@ -1,0 +1,8 @@
+name = "asparagus-perangkat-ajar"
+compatibility_date = "2026-01-01"
+pages_build_output_dir = "."
+
+# Ganti YOUR_KV_NAMESPACE_ID dengan ID KV Namespace yang dibuat di Cloudflare Dashboard
+# [[kv_namespaces]]
+# binding = "ANALYTICS_KV"
+# id = "YOUR_KV_NAMESPACE_ID"
